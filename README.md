@@ -1,4 +1,4 @@
-# Chouzz Blog Writer
+# Chouzz's Blog Writer
 
 A personalized blog writing assistant for [Claude Code](https://code.anthropic.com) that helps transform technical practice snippets into well-structured, progressive blog posts.
 
