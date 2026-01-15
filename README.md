@@ -1,6 +1,6 @@
 # Chouzz's Blog Writer
 
-A personalized blog writing assistant for [Claude Code](https://code.anthropic.com) that helps transform technical practice snippets into well-structured, progressive blog posts.
+A personalized blog writing assistant [plugin](https://code.claude.com/docs/en/plugins) for [Claude Code](https://code.anthropic.com) that helps transform technical practice snippets into well-structured, progressive blog posts.
 
 ## Features
 
@@ -13,15 +13,14 @@ A personalized blog writing assistant for [Claude Code](https://code.anthropic.c
 
 ## Installation
 
-### Claude Code
-
-Clone this repository into your skills directory:
+Add the marketplace and install the plugin:
 
 ```bash
-git clone https://github.com/chouzz/chouzz-blog-writer.git ~/.claude/skills/chouzz-blog-writer
+/plugin marketplace add chouzz/chouzz-blog-writer
+/plugin install chouzz-blog-writer@chouzz-plugins
 ```
 
-Restart Claude Code to load the skill.
+Restart Claude Code after installation to load the plugin.
 
 ## Usage
 
@@ -31,7 +30,7 @@ Once installed, simply say:
 - "Turn this code snippet into an article"
 - "Organize my practice notes into a blog"
 
-The skill will guide you through an interactive process to create a well-structured blog post suitable for platforms like Medium, Dev.to, Zhihu, or Juejin.
+The skill will automatically activate and guide you through an interactive process to create a well-structured blog post suitable for platforms like Medium, Dev.to, Zhihu, or Juejin.
 
 ## Workflow
 
@@ -43,15 +42,20 @@ The skill will guide you through an interactive process to create a well-structu
 6. **Code organization** - Format code blocks with proper explanations
 7. **Final review** - Check for typos, formatting, and publishing readiness
 
-## Structure
+## Plugin Structure
 
 ```
 chouzz-blog-writer/
-├── SKILL.md              # Main skill definition and workflow
-├── README.md             # This file
-└── references/
-    ├── STYLE_GUIDE.md    # Title, opening, and ending patterns
-    └── QA_PATTERNS.md    # Common blog writing scenarios
+├── .claude-plugin/
+│   ├── plugin.json         # Plugin manifest
+│   └── marketplace.json    # Marketplace configuration
+├── skills/
+│   └── chouzz-blog-writer/
+│       ├── SKILL.md        # Main skill definition and workflow
+│       └── references/
+│           ├── STYLE_GUIDE.md    # Title, opening, and ending patterns
+│           └── QA_PATTERNS.md    # Common blog writing scenarios
+└── README.md               # This file
 ```
 
 ## License

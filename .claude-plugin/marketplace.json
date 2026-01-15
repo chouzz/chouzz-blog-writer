@@ -1,0 +1,10 @@
+{
+  "name": "chouzz-plugins",
+  "plugins": [
+    {
+      "name": "chouzz-blog-writer",
+      "description": "Personalized blog writing assistant that helps transform technical practice snippets into well-structured, progressive blog posts suitable for Medium, Zhihu, and similar platforms.",
+      "source": "https://github.com/chouzz/chouzz-blog-writer.git"
+    }
+  ]
+}

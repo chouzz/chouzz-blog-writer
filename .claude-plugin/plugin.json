@@ -1,0 +1,7 @@
+{
+  "name": "chouzz-blog-writer",
+  "description": "Personalized blog writing assistant that helps transform technical practice snippets into well-structured, progressive blog posts suitable for Medium, Zhihu, and similar platforms.",
+  "version": "1.0.0",
+  "author": "chouzz",
+  "license": "MIT"
+}
